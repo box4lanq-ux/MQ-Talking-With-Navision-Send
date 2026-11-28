@@ -1,1 +1,3 @@
-# MQ-Talking with Navision Send
+#Talking with Navision using Message Queue - Sending
+
+Proof of concept
